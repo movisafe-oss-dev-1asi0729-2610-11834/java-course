@@ -6,7 +6,6 @@
 
 # IDE files
 .idea/
-.vscode/
 *.iml
 
 # OS files
@@ -16,3 +15,5 @@ Thumbs.db
 # Temporary files
 *.log
 *.tmp
+config.bat
+node_modules
